@@ -1,0 +1,1 @@
+Décompresser le ZIP et envoyer les fichiers à la racine du dépôt GitHub. Settings > Pages > Deploy from a branch > main > /(root). Ouvrir le site HTTPS sur Chrome Android puis Ajouter à l’écran d’accueil. Exporter régulièrement les données JSON.
